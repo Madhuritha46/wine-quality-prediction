@@ -4,8 +4,8 @@ A Machine Learning web application that predicts wine quality based on physicoch
 
 ## 🌐 Live Demo
 
-[Click Here](https://your-streamlit-app-link.streamlit.app)
 
+(https://wine-quality-prediction-ed48fjqhehcfcllwt3un77.streamlit.app/)
 ---
 
 ## 🚀 Features
